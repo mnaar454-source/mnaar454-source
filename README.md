@@ -179,7 +179,7 @@ A personal portfolio website created to showcase my profile, technical skills, d
 **Technologies:** HTML, CSS and web development technologies.
 
 <div align="left">
-<a href="https://mnaar-portfolio-site--mnaarmnaar371.replit.app">
+<a href="https://mnaar454-source.github.io/">
   <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio"/>
 </a>
 </div>
@@ -248,7 +248,7 @@ I'm always interested in connecting with fellow developers, learning from the co
 <a href="https://github.com/mnaar454-source">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://mnaar-portfolio-site--mnaarmnaar371.replit.app">
+<a href="https://mnaar454-source.github.io/">
   <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
