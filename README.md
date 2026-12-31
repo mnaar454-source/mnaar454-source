@@ -25,14 +25,9 @@
 
 I'm a Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning**. I enjoy turning ideas into working projects and learning something new with each one.
 
-```python
-mnaar = {
-    "role": "Aspiring AI/ML Developer & Web Developer",
-    "education": "B.Tech CSE (AI & ML), Quantum University",
-    "interests": ["Machine Learning", "Deep Learning", "Computer Vision", "Web Development"],
-    "focus": ["Practical AI/ML apps", "Responsive websites", "Problem solving"],
-}
-```
+- 🎯 Aspiring AI/ML Developer and Web Developer
+- 🧠 Interested in Machine Learning, Deep Learning, Computer Vision and Web Development
+- 🚀 Focused on practical AI/ML apps, responsive websites and problem solving
 
 ---
 
